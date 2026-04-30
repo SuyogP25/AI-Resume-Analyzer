@@ -40,11 +40,6 @@ npm start     # or python app.py
 
 ---
 
-## 📷 Screenshots  
-_Add your project screenshots here_
-
----
-
 ## 💡 Use Cases  
 - Students & freshers  
 - Job seekers  
